@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+
+PackageIdentifier: Breaker.Breaker
+PackageVersion: 0.5.0
+PackageLocale: en-US
+Publisher: Breaker
+PublisherUrl: https://heybreaker.com
+PublisherSupportUrl: https://heybreaker.com/help
+PrivacyUrl: https://heybreaker.com/privacy
+PackageName: Breaker
+PackageUrl: https://heybreaker.com
+License: Proprietary
+LicenseUrl: https://heybreaker.com/terms
+ShortDescription: One switch for the places your money leaks on impulse.
+Description: Breaker blocks sportsbooks, prediction markets, fantasy and props sites, sweepstakes casinos and late-night food delivery on your computer. Leave it on all the time or set the hours that get you, take a break that comes back on by itself, and keep your money. Requires a Breaker plan from heybreaker.com.
+Moniker: breaker
+Tags:
+- blocker
+- focus
+- gambling
+- self-control
+- spending
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
