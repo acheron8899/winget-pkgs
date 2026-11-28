@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+
+PackageIdentifier: Breaker.Breaker
+PackageVersion: 0.5.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+Installers:
+- Architecture: x64
+  InstallerUrl: https://heybreaker.com/download/Breaker-0.5.0-setup.exe
+  InstallerSha256: 5B5F20ADBF0E1F23885BCDACA0ADFB58C77FCF5F7EDD3093D42C928EF8032933
+ManifestType: installer
+ManifestVersion: 1.6.0
